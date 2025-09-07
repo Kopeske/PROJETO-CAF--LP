@@ -82,3 +82,15 @@ nav a:hover {
 .btn:hover {
     background: #e68900;
 }
+/* Seções */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.sobre img {
+    margin-top: 20px;
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+}
