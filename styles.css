@@ -45,3 +45,28 @@ nav a {
 nav a:hover {
     color: #ffcc80;
 }
+
+/* Principal */
+.principal {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('./assets/CaféBackground.jpeg') center/cover no-repeat;
+    color: #fff;
+    font-style: var(jost);
+}
+
+.principal h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+  
+}
+
+.principal h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.principal p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
