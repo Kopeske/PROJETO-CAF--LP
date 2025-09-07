@@ -150,4 +150,13 @@ section {
 .contato button:hover {
     background: #5d4037;
 }
+/* Rodapé */
+footer {
+    background: #3e2723;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
 
