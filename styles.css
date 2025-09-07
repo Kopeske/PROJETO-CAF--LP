@@ -70,3 +70,15 @@ nav a:hover {
     font-size: 18px;
     margin-bottom: 20px;
 }
+.btn {
+    padding: 12px 24px;
+    background: #ff9800;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #e68900;
+}
